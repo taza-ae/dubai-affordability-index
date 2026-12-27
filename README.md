@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-affordability-index&utm_content=cover"><img src="cover.jpg" alt="In November 2026, the Taza Dubai Affordability Index stood at 100.35 points. To spend 30% of pay on the modelled new one-bedroom lease, a renter would need AED 17,937 a month against the index’s AED 18,000 salary assumption." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-affordability-index/?utm_source=github&utm_medium=referral&utm_campaign=dubai-affordability-index&utm_content=cover"><img src="cover.jpg" alt="In November 2026, the Taza Dubai Affordability Index stood at 100.35 points. To spend 30% of pay on the modelled new one-bedroom lease, a renter would need AED 17,937 a month against the index’s AED 18,000 salary assumption." width="100%"></a></p>
 
 # Taza Dubai Affordability Index
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676968.svg)](https://doi.org/10.5281/zenodo.25676968) &nbsp; **January 2025 to November 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676968.svg)](https://doi.org/10.5281/zenodo.25676968) &nbsp; **January 2025 to November 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Read the study on Taza](https://taza.ae/research/studies/dubai-affordability-index/) · [Research library](https://taza.ae/research/studies/)
 
 **[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-affordability-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
