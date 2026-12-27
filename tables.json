@@ -1,0 +1,50 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 23,
+    "fields": [
+      "month",
+      "affordability_index",
+      "ddse_new",
+      "ddse_renew",
+      "new_aed_year",
+      "renew_aed_year",
+      "pay_30_aed_month",
+      "renew_pay_30_aed_month",
+      "new_share_pct",
+      "margin_aed_year",
+      "new_keep_up_pct",
+      "renew_keep_up_pct",
+      "coverage_change_3_new_pct",
+      "coverage_change_3_renew_pct"
+    ]
+  },
+  {
+    "name": "models",
+    "path": "models.csv",
+    "rows": 92,
+    "fields": [
+      "month",
+      "size",
+      "new_p25",
+      "new_mid",
+      "new_p75",
+      "renew_mid"
+    ]
+  },
+  {
+    "name": "variants",
+    "path": "variants.csv",
+    "rows": 138,
+    "fields": [
+      "month",
+      "variant",
+      "contracts",
+      "anchor_aed_year",
+      "model_aed_year",
+      "margin_aed_year",
+      "index_points"
+    ]
+  }
+]

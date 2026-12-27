@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "Taza Dubai Affordability Index"
+abstract: "In November 2026, the Taza Dubai Affordability Index stood at 100.35 points. To spend 30% of pay on the modelled new one-bedroom lease, a renter would need AED 17,937 a month against the index’s AED 18,000 salary assumption. Pay and budget shares are scenarios. Monthly rents are modelled from broad apartment indices and fixed annual medians. The figures cannot estimate how many households can afford a home. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-affordability-index"
+url: "https://github.com/taza-ae/dubai-affordability-index"
+license: MIT
+keywords: ["Dubai", "data journalism", "Taza Research", "Dubai rent", "affordability index", "salary", "Ejari", "lease renewal", "housing costs"]

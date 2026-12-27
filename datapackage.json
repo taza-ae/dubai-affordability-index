@@ -1,0 +1,112 @@
+{
+  "name": "dubai-affordability-index",
+  "title": "Taza Dubai Affordability Index",
+  "description": "In November 2026, the Taza Dubai Affordability Index stood at 100.35 points. To spend 30% of pay on the modelled new one-bedroom lease, a renter would need AED 17,937 a month against the index’s AED 18,000 salary assumption. Pay and budget shares are scenarios. Monthly rents are modelled from broad apartment indices and fixed annual medians. The figures cannot estimate how many households can afford a home.",
+  "homepage": "https://github.com/taza-ae/dubai-affordability-index",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "Dubai-Open-Data-Licence",
+      "title": "Dubai Open Data Licence",
+      "path": "https://github.com/taza-ae/dubai-affordability-index/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Dubai calendar month, YYYY-MM"
+          },
+          {
+            "name": "affordability_index",
+            "type": "number",
+            "description": "Points, 100 when 30% of AED 18,000 monthly pay covers modelled new one-bedroom rent exactly"
+          },
+          {
+            "name": "ddse_new",
+            "type": "number",
+            "description": "DDSE Units - New index, 2024 = 100"
+          },
+          {
+            "name": "ddse_renew",
+            "type": "number",
+            "description": "DDSE Units - Renew index, 2024 = 100"
+          },
+          {
+            "name": "new_aed_year",
+            "type": "number",
+            "description": "Modelled annual rent for a new one-bedroom lease, AED"
+          },
+          {
+            "name": "renew_aed_year",
+            "type": "number",
+            "description": "Modelled annual rent for a renewed one-bedroom lease, AED"
+          },
+          {
+            "name": "pay_30_aed_month",
+            "type": "number",
+            "description": "Monthly pay at 30% for a new one-bedroom lease, AED"
+          },
+          {
+            "name": "renew_pay_30_aed_month",
+            "type": "number",
+            "description": "Monthly pay at 30% for a renewed one-bedroom lease, AED"
+          },
+          {
+            "name": "new_share_pct",
+            "type": "number",
+            "description": "Modelled new one-bedroom rent as a percentage of AED 18,000 monthly pay"
+          },
+          {
+            "name": "margin_aed_year",
+            "type": "number",
+            "description": "AED 64,800 annual budget less modelled new one-bedroom rent, AED"
+          },
+          {
+            "name": "new_keep_up_pct",
+            "type": "number",
+            "description": "Annual pay change to hold new-lease coverage constant, percent"
+          },
+          {
+            "name": "renew_keep_up_pct",
+            "type": "number",
+            "description": "Annual pay change to hold renewal coverage constant, percent"
+          },
+          {
+            "name": "coverage_change_3_new_pct",
+            "type": "number",
+            "description": "Relative change in new-lease coverage after a 3% pay rise over 12 months, percent"
+          },
+          {
+            "name": "coverage_change_3_renew_pct",
+            "type": "number",
+            "description": "Relative change in renewal coverage after a 3% pay rise over 12 months, percent"
+          }
+        ]
+      }
+    },
+    {
+      "name": "models",
+      "path": "models.csv",
+      "format": "csv"
+    },
+    {
+      "name": "variants",
+      "path": "variants.csv",
+      "format": "csv"
+    }
+  ]
+}

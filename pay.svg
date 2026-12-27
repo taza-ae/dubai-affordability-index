@@ -1,0 +1,60 @@
+<svg width="1120" height="658" viewBox="0 0 1120 658" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>How much of a pay rise keeps pace with rent?</title><desc>Change in pay needed to keep rent at the same share of income as a year earlier.</desc>
+<rect width="1120" height="658" fill="white"/>
+<rect x="46.00" y="32.00" width="30.00" height="6.00" fill="#007763"/>
+<text x="90.00" y="42.00" text-anchor="start" font-size="17" font-weight="700" fill="#007763">DUBAI   /   SALARY SCENARIOS</text>
+<text x="46.00" y="96.00" text-anchor="start" font-size="37" font-weight="700" fill="#10284c">How much of a pay rise keeps pace with rent?</text>
+<text x="46.00" y="135.00" text-anchor="start" font-size="22" font-weight="400" fill="#475e73">Change in pay needed to keep rent at the same share of income as a year earlier.</text>
+<line x1="48.00" x2="80.00" y1="178.00" y2="178.00" stroke="#007763" stroke-width="5"/>
+<text x="92.00" y="185.00" text-anchor="start" font-size="21" font-weight="700" fill="#007763">New leases   1.69%</text>
+<line x1="323.00" x2="355.00" y1="178.00" y2="178.00" stroke="#b84a1f" stroke-width="5"/>
+<text x="367.00" y="185.00" text-anchor="start" font-size="21" font-weight="700" fill="#b84a1f">Renewals   4.71%</text>
+<line x1="612.00" x2="654.00" y1="178.00" y2="178.00" stroke="#10284c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="668.00" y="185.00" text-anchor="start" font-size="20" font-weight="400" fill="#10284c">Illustrative 3% pay rise</text>
+<line x1="104.00" x2="1030.00" y1="520.00" y2="520.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="90.00" y="527.00" text-anchor="end" font-size="19" font-weight="400" fill="#475e73">0%</text>
+<line x1="104.00" x2="1030.00" y1="461.00" y2="461.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="90.00" y="468.00" text-anchor="end" font-size="19" font-weight="400" fill="#475e73">2%</text>
+<line x1="104.00" x2="1030.00" y1="402.00" y2="402.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="90.00" y="409.00" text-anchor="end" font-size="19" font-weight="400" fill="#475e73">4%</text>
+<line x1="104.00" x2="1030.00" y1="343.00" y2="343.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="90.00" y="350.00" text-anchor="end" font-size="19" font-weight="400" fill="#475e73">6%</text>
+<line x1="104.00" x2="1030.00" y1="284.00" y2="284.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="90.00" y="291.00" text-anchor="end" font-size="19" font-weight="400" fill="#475e73">8%</text>
+<line x1="104.00" x2="1030.00" y1="225.00" y2="225.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="90.00" y="232.00" text-anchor="end" font-size="19" font-weight="400" fill="#475e73">10%</text>
+<line x1="104.00" x2="1030.00" y1="431.50" y2="431.50" stroke="#10284c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="112.00" y="560.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">Jan 2026</text>
+<text x="293.60" y="560.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">Mar 2026</text>
+<text x="475.20" y="560.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">May 2026</text>
+<text x="656.80" y="560.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">Jul 2026</text>
+<text x="838.40" y="560.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">Sep 2026</text>
+<text x="1020.00" y="560.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">Nov 2026</text>
+<polyline points="112.00,255.91 202.80,257.13 293.60,263.30 384.40,276.91 475.20,297.48 566.00,317.82 656.80,346.94 747.60,368.22 838.40,403.08 929.20,437.59 1020.00,470.02" stroke="#007763" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+<circle cx="112.00" cy="255.91" r="4" fill="#007763"/>
+<circle cx="202.80" cy="257.13" r="4" fill="#007763"/>
+<circle cx="293.60" cy="263.30" r="4" fill="#007763"/>
+<circle cx="384.40" cy="276.91" r="4" fill="#007763"/>
+<circle cx="475.20" cy="297.48" r="4" fill="#007763"/>
+<circle cx="566.00" cy="317.82" r="4" fill="#007763"/>
+<circle cx="656.80" cy="346.94" r="4" fill="#007763"/>
+<circle cx="747.60" cy="368.22" r="4" fill="#007763"/>
+<circle cx="838.40" cy="403.08" r="4" fill="#007763"/>
+<circle cx="929.20" cy="437.59" r="4" fill="#007763"/>
+<circle cx="1020.00" cy="470.02" r="7" fill="#007763"/>
+<polyline points="112.00,331.19 202.80,334.72 293.60,338.27 384.40,340.28 475.20,342.22 566.00,343.77 656.80,345.91 747.60,347.19 838.40,356.80 929.20,367.05 1020.00,381.08" stroke="#b84a1f" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+<circle cx="112.00" cy="331.19" r="4" fill="#b84a1f"/>
+<circle cx="202.80" cy="334.72" r="4" fill="#b84a1f"/>
+<circle cx="293.60" cy="338.27" r="4" fill="#b84a1f"/>
+<circle cx="384.40" cy="340.28" r="4" fill="#b84a1f"/>
+<circle cx="475.20" cy="342.22" r="4" fill="#b84a1f"/>
+<circle cx="566.00" cy="343.77" r="4" fill="#b84a1f"/>
+<circle cx="656.80" cy="345.91" r="4" fill="#b84a1f"/>
+<circle cx="747.60" cy="347.19" r="4" fill="#b84a1f"/>
+<circle cx="838.40" cy="356.80" r="4" fill="#b84a1f"/>
+<circle cx="929.20" cy="367.05" r="4" fill="#b84a1f"/>
+<circle cx="1020.00" cy="381.08" r="7" fill="#b84a1f"/>
+<line x1="46.00" x2="1074.00" y1="592.00" y2="592.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="46.00" y="631.00" text-anchor="start" font-size="21" font-weight="700" fill="#10284c">Taza · taza.ae</text>
+<text x="1074.00" y="630.00" text-anchor="end" font-size="18" font-weight="400" fill="#475e73">DDSE · Units, new and renewed · matching pay growth, year on year</text>
+</svg>

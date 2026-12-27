@@ -1,0 +1,170 @@
+{
+  "id": "dubai-affordability-index",
+  "title": "Taza Dubai Affordability Index",
+  "edition": "1.0.0",
+  "coverage": "January 2025 to November 2026",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-affordability-index",
+  "credit": "Taza (https://taza.ae/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://github.com/taza-ae/dubai-affordability-index/releases/tag/v1.0.0",
+  "provider": "Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza",
+  "license": "Dubai Open Data Licence",
+  "terms": "https://github.com/taza-ae/dubai-affordability-index/blob/main/NOTICE.md",
+  "summary": "In November 2026, the Taza Dubai Affordability Index stood at 100.35 points. To spend 30% of pay on the modelled new one-bedroom lease, a renter would need AED 17,937 a month against the index’s AED 18,000 salary assumption.",
+  "context": "In November 2026, keeping rent at the previous year’s share of pay took a pay change of +1.69% for new leases and +4.71% for renewals.",
+  "limitations": "Pay and budget shares are scenarios. Monthly rents are modelled from broad apartment indices and fixed annual medians. The figures cannot estimate how many households can afford a home.",
+  "method": "Divide 30% of AED 18,000 × 12 by a one-bedroom rent benchmark and multiply by 100. The AED 65,000 anchor moves with the DDSE new-unit rent index relative to its December 2025 to November 2026 mean.",
+  "summary_ar": "بلغ مؤشر تازا للقدرة على تحمّل الإيجار في دبي 100.35 نقطة في نوفمبر 2026، وبلغ الراتب الشهري اللازم وفق النموذج 17,937 درهماً لتخصيص 30٪ منه لإيجار شقة بغرفة نوم واحدة بعقد جديد.",
+  "rows": 23,
+  "csv": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/data.csv",
+  "json": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/records.json",
+  "schema": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/datapackage.json",
+  "chart": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/chart.png",
+  "svg": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/chart.svg",
+  "embed": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/embed.html",
+  "html": "<iframe title=\"Taza Dubai Affordability Index\" src=\"https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
+  "inputs": "https://github.com/taza-ae/dubai-affordability-index/blob/main/METHOD.md",
+  "headline": "In November 2026, the Taza Dubai Affordability Index stood at 100.35 points. To spend 30% of pay on the modelled new one-bedroom lease, a renter would need AED 17,937 a month against the index’s AED 18,000 salary assumption.",
+  "doi": null,
+  "interactive": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-affordability-index/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "models",
+      "path": "models.csv",
+      "rows": 92,
+      "fields": [
+        "month",
+        "size",
+        "new_p25",
+        "new_mid",
+        "new_p75",
+        "renew_mid"
+      ],
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-affordability-index/v1.0.0/models.csv",
+      "sha256": "8d64bb7e2dc517e07182671cb68f6f387799c8f7ce88da4657a37b0b0b251687"
+    },
+    {
+      "name": "variants",
+      "path": "variants.csv",
+      "rows": 138,
+      "fields": [
+        "month",
+        "variant",
+        "contracts",
+        "anchor_aed_year",
+        "model_aed_year",
+        "margin_aed_year",
+        "index_points"
+      ],
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-affordability-index/v1.0.0/variants.csv",
+      "sha256": "28ca5abd0f0c3a5f6a13402c004df8941040e98da15a3bf0cb04e56f1ebcb2ce"
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-affordability-index",
+  "latest_period": "2026-11",
+  "latest_value": 100.35,
+  "unit": "index points",
+  "signal": "One-bedroom rent covered by a fixed budget",
+  "base": "100 = AED 64,800 covers the modelled annual rent on a new one-bedroom lease exactly",
+  "frequency": "monthly",
+  "trend": [
+    [
+      "2025-01",
+      109.54
+    ],
+    [
+      "2025-02",
+      108.69
+    ],
+    [
+      "2025-03",
+      107.96
+    ],
+    [
+      "2025-04",
+      107.27
+    ],
+    [
+      "2025-05",
+      106.41
+    ],
+    [
+      "2025-06",
+      105.8
+    ],
+    [
+      "2025-07",
+      104.92
+    ],
+    [
+      "2025-08",
+      104.38
+    ],
+    [
+      "2025-09",
+      103.53
+    ],
+    [
+      "2025-10",
+      102.76
+    ],
+    [
+      "2025-11",
+      102.05
+    ],
+    [
+      "2025-12",
+      101.36
+    ],
+    [
+      "2026-01",
+      100.54
+    ],
+    [
+      "2026-02",
+      99.8
+    ],
+    [
+      "2026-03",
+      99.31
+    ],
+    [
+      "2026-04",
+      99.1
+    ],
+    [
+      "2026-05",
+      98.95
+    ],
+    [
+      "2026-06",
+      99.02
+    ],
+    [
+      "2026-07",
+      99.1
+    ],
+    [
+      "2026-08",
+      99.27
+    ],
+    [
+      "2026-09",
+      99.59
+    ],
+    [
+      "2026-10",
+      99.97
+    ],
+    [
+      "2026-11",
+      100.35
+    ]
+  ],
+  "kit": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/dubai-affordability-index.zip",
+  "parquet": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/data.parquet",
+  "cover": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/cover.jpg",
+  "date": "2026-12-27",
+  "latest_url": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/latest.json"
+}

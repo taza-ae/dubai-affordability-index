@@ -1,0 +1,25 @@
+<svg width="1120" height="658" viewBox="0 0 1120 658" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>What changes when the lease sample changes?</title><desc>Nov 2026 · annual budget less modelled one-bedroom rent, in AED. Budget held at AED 64,800.</desc>
+<rect width="1120" height="658" fill="white"/>
+<rect x="46.00" y="32.00" width="30.00" height="6.00" fill="#007763"/>
+<text x="90.00" y="42.00" text-anchor="start" font-size="17" font-weight="700" fill="#007763">DUBAI   /   SAMPLE SENSITIVITY</text>
+<text x="46.00" y="96.00" text-anchor="start" font-size="37" font-weight="700" fill="#10284c">What changes when the lease sample changes?</text>
+<text x="46.00" y="135.00" text-anchor="start" font-size="22" font-weight="400" fill="#475e73">Nov 2026 · annual budget less modelled one-bedroom rent, in AED. Budget held at AED 64,800.</text>
+<text x="660.00" y="206.00" text-anchor="end" font-size="20" font-weight="700" fill="#b84a1f">Shortfall</text>
+<text x="700.00" y="206.00" text-anchor="start" font-size="20" font-weight="700" fill="#007763">Surplus</text>
+<text x="46.00" y="274.00" text-anchor="start" font-size="22" font-weight="400" fill="#10284c">Individual tenants only</text>
+<rect x="680.00" y="246.00" width="228.00" height="42.00" fill="#007763"/>
+<text x="922.00" y="275.00" text-anchor="start" font-size="24" font-weight="700" fill="#007763">+609</text>
+<text x="46.00" y="370.00" text-anchor="start" font-size="22" font-weight="700" fill="#10284c">All eligible leases</text>
+<rect x="680.00" y="342.00" width="84.90" height="42.00" fill="#007763"/>
+<text x="778.90" y="371.00" text-anchor="start" font-size="24" font-weight="700" fill="#007763">+227</text>
+<text x="46.00" y="466.00" text-anchor="start" font-size="22" font-weight="400" fill="#10284c">Floor area · 5th–95th pct.</text>
+<rect x="579.05" y="438.00" width="100.95" height="42.00" fill="#b84a1f"/>
+<text x="565.05" y="467.00" text-anchor="end" font-size="24" font-weight="700" fill="#b84a1f">-270</text>
+<line x1="680.00" x2="680.00" y1="220.00" y2="497.00" stroke="#10284c" stroke-width="2"/>
+<text x="680.00" y="523.00" text-anchor="middle" font-size="18" font-weight="400" fill="#475e73">0</text>
+<text x="46.00" y="562.00" text-anchor="start" font-size="21" font-weight="400" fill="#475e73">Each sample sets a different annual median. All follow the same monthly rent index.</text>
+<line x1="46.00" x2="1074.00" y1="592.00" y2="592.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="46.00" y="631.00" text-anchor="start" font-size="21" font-weight="700" fill="#10284c">Taza · taza.ae</text>
+<text x="1074.00" y="630.00" text-anchor="end" font-size="18" font-weight="400" fill="#475e73">DLD · Ejari  /  Taza rent and salary study  /  DDSE · Units, new leases</text>
+</svg>

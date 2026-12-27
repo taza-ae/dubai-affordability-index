@@ -1,0 +1,46 @@
+<svg width="1120" height="658" viewBox="0 0 1120 658" xmlns="http://www.w3.org/2000/svg" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>A steady median hides two different moves</title><desc>Annual rent in AED, by contract start date. The line spans the middle half of leases.</desc>
+<rect width="1120" height="658" fill="white"/>
+<rect x="46.00" y="32.00" width="30.00" height="6.00" fill="#007763"/>
+<text x="90.00" y="42.00" text-anchor="start" font-size="17" font-weight="700" fill="#007763">DUBAI   /   REGISTERED NEW ONE-BEDROOM LEASES</text>
+<text x="46.00" y="96.00" text-anchor="start" font-size="37" font-weight="700" fill="#10284c">A steady median hides two different moves</text>
+<text x="46.00" y="135.00" text-anchor="start" font-size="22" font-weight="400" fill="#475e73">Annual rent in AED, by contract start date. The line spans the middle half of leases.</text>
+<line x1="365.45" x2="365.45" y1="214.00" y2="495.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="365.45" y="526.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">40,000</text>
+<line x1="496.36" x2="496.36" y1="214.00" y2="495.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="496.36" y="526.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">50,000</text>
+<line x1="627.27" x2="627.27" y1="214.00" y2="495.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="627.27" y="526.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">60,000</text>
+<line x1="758.18" x2="758.18" y1="214.00" y2="495.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="758.18" y="526.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">70,000</text>
+<line x1="889.09" x2="889.09" y1="214.00" y2="495.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="889.09" y="526.00" text-anchor="middle" font-size="19" font-weight="400" fill="#475e73">80,000</text>
+<text x="46.00" y="257.00" text-anchor="start" font-size="21" font-weight="700" fill="#10284c">Year to Nov 2024</text>
+<line x1="391.64" x2="831.22" y1="250.00" y2="250.00" stroke="#007763" stroke-width="7"/>
+<line x1="391.64" x2="391.64" y1="240.00" y2="260.00" stroke="#007763" stroke-width="4"/>
+<text x="391.64" y="227.00" text-anchor="middle" font-size="21" font-weight="700" fill="#007763">42,000</text>
+<circle cx="588.00" cy="250" r="10" fill="#b84a1f" stroke="white" stroke-width="2"/>
+<text x="588.00" y="227.00" text-anchor="middle" font-size="21" font-weight="700" fill="#b84a1f">57,000</text>
+<line x1="831.22" x2="831.22" y1="240.00" y2="260.00" stroke="#007763" stroke-width="4"/>
+<text x="831.22" y="227.00" text-anchor="middle" font-size="21" font-weight="700" fill="#007763">75,579</text>
+<text x="46.00" y="362.00" text-anchor="start" font-size="21" font-weight="700" fill="#10284c">Year to Nov 2025</text>
+<line x1="496.36" x2="941.45" y1="355.00" y2="355.00" stroke="#007763" stroke-width="7"/>
+<line x1="496.36" x2="496.36" y1="345.00" y2="365.00" stroke="#007763" stroke-width="4"/>
+<text x="496.36" y="332.00" text-anchor="middle" font-size="21" font-weight="700" fill="#007763">50,000</text>
+<circle cx="692.73" cy="355" r="10" fill="#b84a1f" stroke="white" stroke-width="2"/>
+<text x="692.73" y="332.00" text-anchor="middle" font-size="21" font-weight="700" fill="#b84a1f">65,000</text>
+<line x1="941.45" x2="941.45" y1="345.00" y2="365.00" stroke="#007763" stroke-width="4"/>
+<text x="941.45" y="332.00" text-anchor="middle" font-size="21" font-weight="700" fill="#007763">84,000</text>
+<text x="46.00" y="467.00" text-anchor="start" font-size="21" font-weight="700" fill="#10284c">Year to Nov 2026</text>
+<line x1="516.00" x2="889.09" y1="460.00" y2="460.00" stroke="#007763" stroke-width="7"/>
+<line x1="516.00" x2="516.00" y1="450.00" y2="470.00" stroke="#007763" stroke-width="4"/>
+<text x="516.00" y="437.00" text-anchor="middle" font-size="21" font-weight="700" fill="#007763">51,500</text>
+<circle cx="692.73" cy="460" r="10" fill="#b84a1f" stroke="white" stroke-width="2"/>
+<text x="692.73" y="437.00" text-anchor="middle" font-size="21" font-weight="700" fill="#b84a1f">65,000</text>
+<line x1="889.09" x2="889.09" y1="450.00" y2="470.00" stroke="#007763" stroke-width="4"/>
+<text x="889.09" y="437.00" text-anchor="middle" font-size="21" font-weight="700" fill="#007763">80,000</text>
+<text x="46.00" y="567.00" text-anchor="start" font-size="20" font-weight="400" fill="#475e73">Orange marks the median. The endpoints show the lower and upper quartiles.</text>
+<line x1="46.00" x2="1074.00" y1="592.00" y2="592.00" stroke="#d4dfe4" stroke-width="1"/>
+<text x="46.00" y="631.00" text-anchor="start" font-size="21" font-weight="700" fill="#10284c">Taza · taza.ae</text>
+<text x="1074.00" y="630.00" text-anchor="end" font-size="18" font-weight="400" fill="#475e73">Dubai Land Department · Ejari  /  Taza · annual rent tables</text>
+</svg>

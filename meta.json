@@ -1,0 +1,149 @@
+{
+  "key": "afford",
+  "title": "Taza Dubai Affordability Index",
+  "period": "January 2025 to November 2026",
+  "latest_period": "2026-11",
+  "latest_value": 100.35,
+  "unit": "index points",
+  "frequency": "monthly",
+  "signal": "One-bedroom rent covered by a fixed budget",
+  "base": "100 = AED 64,800 covers the modelled annual rent on a new one-bedroom lease exactly",
+  "summary": "In November 2026, the Taza Dubai Affordability Index stood at 100.35 points. To spend 30% of pay on the modelled new one-bedroom lease, a renter would need AED 17,937 a month against the index’s AED 18,000 salary assumption.",
+  "context": "In November 2026, keeping rent at the previous year’s share of pay took a pay change of +1.69% for new leases and +4.71% for renewals.",
+  "limitations": "Pay and budget shares are scenarios. Monthly rents are modelled from broad apartment indices and fixed annual medians. The figures cannot estimate how many households can afford a home.",
+  "method": "Divide 30% of AED 18,000 × 12 by a one-bedroom rent benchmark and multiply by 100. The AED 65,000 anchor moves with the DDSE new-unit rent index relative to its December 2025 to November 2026 mean.",
+  "provider": "Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza",
+  "summary_ar": "بلغ مؤشر تازا للقدرة على تحمّل الإيجار في دبي 100.35 نقطة في نوفمبر 2026، وبلغ الراتب الشهري اللازم وفق النموذج 17,937 درهماً لتخصيص 30٪ منه لإيجار شقة بغرفة نوم واحدة بعقد جديد.",
+  "license": "Dubai Open Data Licence",
+  "terms": "The [Dubai Data and Statistics Establishment](https://data.dubai/o/dda/data-services/dataset-metadata?datasetId=250159075&download=true) publishes the Residential Rent Price Index from Ejari. The Dubai Land Department publishes [Rent Contracts](https://data.dubai/). [Taza](https://taza.ae/) used both to model rent coverage. The DDSE extract and adapted tables are shared under the Dubai Open Data Licence. The original [Taza annual tables](https://github.com/taza-ae/dubai-rent-and-salary) carry [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with the underlying Dubai open data terms. Credit both publishers and Taza, identify adaptations and retain the applicable terms. The index is independent and carries no government endorsement.",
+  "question": "How far would a salary stretch on a new lease or a renewal?",
+  "category": "Rental affordability",
+  "hero": [
+    "Dubai affordability",
+    "How far does a fixed salary stretch?",
+    "100.35",
+    "17,937",
+    "Coverage points",
+    "AED pay / month",
+    "One bedroom · new lease · 30% of pay",
+    "DDSE and DLD · 2026-11 · modelled rent"
+  ],
+  "dictionary": {
+    "month": "Dubai calendar month, YYYY-MM",
+    "affordability_index": "Points, 100 when 30% of AED 18,000 monthly pay covers modelled new one-bedroom rent exactly",
+    "ddse_new": "DDSE Units - New index, 2024 = 100",
+    "ddse_renew": "DDSE Units - Renew index, 2024 = 100",
+    "new_aed_year": "Modelled annual rent for a new one-bedroom lease, AED",
+    "renew_aed_year": "Modelled annual rent for a renewed one-bedroom lease, AED",
+    "pay_30_aed_month": "Monthly pay at 30% for a new one-bedroom lease, AED",
+    "renew_pay_30_aed_month": "Monthly pay at 30% for a renewed one-bedroom lease, AED",
+    "new_share_pct": "Modelled new one-bedroom rent as a percentage of AED 18,000 monthly pay",
+    "margin_aed_year": "AED 64,800 annual budget less modelled new one-bedroom rent, AED",
+    "new_keep_up_pct": "Annual pay change to hold new-lease coverage constant, percent",
+    "renew_keep_up_pct": "Annual pay change to hold renewal coverage constant, percent",
+    "coverage_change_3_new_pct": "Relative change in new-lease coverage after a 3% pay rise over 12 months, percent",
+    "coverage_change_3_renew_pct": "Relative change in renewal coverage after a 3% pay rise over 12 months, percent"
+  },
+  "keywords": [
+    "Dubai rent",
+    "affordability index",
+    "salary",
+    "Ejari",
+    "lease renewal",
+    "housing costs"
+  ],
+  "trend": [
+    [
+      "2025-01",
+      109.54
+    ],
+    [
+      "2025-02",
+      108.69
+    ],
+    [
+      "2025-03",
+      107.96
+    ],
+    [
+      "2025-04",
+      107.27
+    ],
+    [
+      "2025-05",
+      106.41
+    ],
+    [
+      "2025-06",
+      105.8
+    ],
+    [
+      "2025-07",
+      104.92
+    ],
+    [
+      "2025-08",
+      104.38
+    ],
+    [
+      "2025-09",
+      103.53
+    ],
+    [
+      "2025-10",
+      102.76
+    ],
+    [
+      "2025-11",
+      102.05
+    ],
+    [
+      "2025-12",
+      101.36
+    ],
+    [
+      "2026-01",
+      100.54
+    ],
+    [
+      "2026-02",
+      99.8
+    ],
+    [
+      "2026-03",
+      99.31
+    ],
+    [
+      "2026-04",
+      99.1
+    ],
+    [
+      "2026-05",
+      98.95
+    ],
+    [
+      "2026-06",
+      99.02
+    ],
+    [
+      "2026-07",
+      99.1
+    ],
+    [
+      "2026-08",
+      99.27
+    ],
+    [
+      "2026-09",
+      99.59
+    ],
+    [
+      "2026-10",
+      99.97
+    ],
+    [
+      "2026-11",
+      100.35
+    ]
+  ]
+}
