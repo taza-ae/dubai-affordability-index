@@ -105,7 +105,7 @@
   "summary": "In November 2026, the Taza Dubai Affordability Index stood at 100.35 points. To spend 30% of pay on the modelled new one-bedroom lease, a renter would need AED 17,937 a month against the index’s AED 18,000 salary assumption.",
   "limitations": "Pay and budget shares are scenarios. Monthly rents are modelled from broad apartment indices and fixed annual medians. The figures cannot estimate how many households can afford a home.",
   "source_url": "https://github.com/taza-ae/dubai-affordability-index",
-  "credit": "Taza (https://taza.ae/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://github.com/taza-ae/dubai-affordability-index/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://doi.org/10.5281/zenodo.25676968",
   "license": "Dubai Open Data Licence",
   "terms": "https://github.com/taza-ae/dubai-affordability-index/blob/main/NOTICE.md",
   "csv": "https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/data.csv",
@@ -113,5 +113,5 @@
   "provider": "Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza",
   "method": "Divide 30% of AED 18,000 × 12 by a one-bedroom rent benchmark and multiply by 100. The AED 65,000 anchor moves with the DDSE new-unit rent index relative to its December 2025 to November 2026 mean.",
   "summary_ar": "بلغ مؤشر تازا للقدرة على تحمّل الإيجار في دبي 100.35 نقطة في نوفمبر 2026، وبلغ الراتب الشهري اللازم وفق النموذج 17,937 درهماً لتخصيص 30٪ منه لإيجار شقة بغرفة نوم واحدة بعقد جديد.",
-  "doi": null
+  "doi": "https://doi.org/10.5281/zenodo.25676968"
 }

@@ -13,7 +13,7 @@ Pay and budget shares are scenarios. Monthly rents are modelled from broad apart
 بلغ مؤشر تازا للقدرة على تحمّل الإيجار في دبي 100.35 نقطة في نوفمبر 2026، وبلغ الراتب الشهري اللازم وفق النموذج 17,937 درهماً لتخصيص 30٪ منه لإيجار شقة بغرفة نوم واحدة بعقد جديد.
 
 ## Citation
-Taza (https://taza.ae/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://github.com/taza-ae/dubai-affordability-index/releases/tag/v1.0.0
+Taza (https://taza.ae/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://doi.org/10.5281/zenodo.25676968
 - [Full study](https://github.com/taza-ae/dubai-affordability-index)
 - [Method](https://github.com/taza-ae/dubai-affordability-index/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-affordability-index/blob/main/NOTICE.md)

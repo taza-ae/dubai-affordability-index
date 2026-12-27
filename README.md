@@ -2,7 +2,7 @@
 
 # Taza Dubai Affordability Index
 
-**January 2025 to November 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676968.svg)](https://doi.org/10.5281/zenodo.25676968) &nbsp; **January 2025 to November 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
 
 **[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-affordability-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -150,7 +150,7 @@ Run `python3 refresh.py` in a **separate working copy** for a source check and l
 <iframe title="Taza Dubai Affordability Index" src="https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://github.com/taza-ae/dubai-affordability-index/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://doi.org/10.5281/zenodo.25676968
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
