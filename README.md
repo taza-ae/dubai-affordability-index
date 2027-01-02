@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676968.svg)](https://doi.org/10.5281/zenodo.25676968) &nbsp; **January 2025 to November 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Read the study on Taza](https://taza.ae/research/studies/dubai-affordability-index/) · [Research library](https://taza.ae/research/studies/)
 
-**[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-affordability-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Open the calculator](https://taza.ae/research/desk/dubai-affordability-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-affordability-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 ### Latest reading · 2026-11
 
@@ -147,10 +147,11 @@ Run `python3 refresh.py` in a **separate working copy** for a source check and l
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="Taza Dubai Affordability Index" src="https://taza-ae-dubai-indices.static.hf.space/dubai-affordability-index/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="Taza Dubai Affordability Index" src="https://taza.ae/research/desk/dubai-affordability-index/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-affordability-index/">Taza Research (taza.ae)</a> · Taza Dubai Affordability Index<br>Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza.</p>
 ```
 
-> Taza (https://taza.ae/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://doi.org/10.5281/zenodo.25676968
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-affordability-index/), “Taza Dubai Affordability Index” v1.0.0. Data from Dubai Data and Statistics Establishment and Dubai Land Department (Ejari), analysed by Taza. https://doi.org/10.5281/zenodo.25676968
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
